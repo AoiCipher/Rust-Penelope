@@ -1,8 +1,8 @@
 # AGENTS.md - Penelope Rust Port
 
 This file explains the architecture, conventions and extension points for
-contributors and coding agents working on this repository. The original Python
-project is kept read-only in `penelope/`; `PARITY.md` tracks feature parity and
+contributors working on this repository. The original Python project is kept
+read-only in `penelope/`; `PARITY.md` tracks feature parity and
 `README.md` documents user-facing behavior.
 
 ## Purpose
@@ -28,8 +28,7 @@ shell.
 - `crates/penelope-core/examples/` - library usage examples (reverse, bind,
   socket reuse).
 - `crates/penelope-core/tests/integration.rs` - integration tests.
-- `.github/workflows/ci.yml` - CI matrix (ubuntu-latest, macos-latest,
-  windows-latest): fmt check, clippy with `-D warnings`, tests, release build.
+- `.github/workflows/` - CI/CD not available for now; workflows removed.
 - `AGENTS.md`, `PARITY.md`, `README.md`, `LICENSE`.
 
 ## Module responsibilities (`crates/penelope-core/src`)
@@ -94,9 +93,9 @@ cargo build --workspace --release
 
 Integration tests do not require a terminal; they drive `App::step` directly.
 Unix-only code must stay behind `#[cfg(unix)]` (or `#[cfg(target_os = ...)]`),
-and Windows-only code behind `#[cfg(windows)]`, so all three CI matrix targets
-compile. CI runs fmt, clippy, tests and a release build on ubuntu-latest,
-macos-latest and windows-latest.
+and Windows-only code behind `#[cfg(windows)]`, so all three host targets
+compile (Linux, macOS, Windows). CI/CD is not available for now; run fmt,
+clippy, tests and a release build locally on the platform you change.
 
 ## Coding standards
 

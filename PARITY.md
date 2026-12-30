@@ -273,7 +273,7 @@ Legend: `[x]` implemented and verified (unit/integration test or manual check wh
 - [x] `AGENTS.md` architecture, build/test/lint, standards, extension guides, dependency justifications, references
 - [x] `README.md` install, usage, detach keys, logs, library API, measurements, limitations, license, disclaimer, attribution
 - [x] `LICENSE` GPL-3.0 at root (copied from `penelope/LICENSE`)
-- [x] CI matrix (ubuntu, macos, windows) workflow added; local Windows run verified, remote CI run pending push
+- [ ] CI matrix (ubuntu, macos, windows) workflow added; local Windows run verified, remote CI run pending push - CI/CD not available for now
 - [ ] Resource measurements vs Python - Rust numbers recorded in README; Python baseline requires a Unix host (no WSL/Unix host available on this Windows machine)
 - [ ] Manual verification checks - Windows-relevant checks done (HTTP server GET/PUT, MCP auth, version/interfaces/check-urls, signal-independent paths); Linux/macOS PTY upgrade, resize and terminal restore checks deferred to a Unix host/CI
 - [x] `penelope/` folder untouched
